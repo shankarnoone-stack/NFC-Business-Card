@@ -1,5 +1,8 @@
-﻿Designator,Footprint,Quantity,Value,LCSC Part #
-C1,0603,1,220n, 
-D1,0805,1,LED,
-R1,0603,1,47,
-U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,1,NT3H2111W0FHKH,C710403
+﻿Designator,Footprint,Quantity,Value,LCSC Part #,Unit Cost,Total Cost (Qty 2)
+C1,0603,2,220n,C21120,$0.0078,$0.0156
+D1,0805,2,LED,C2296,$0.0148,$0.0296
+R1,0603,2,47,C23182,$0.0015,$0.0030
+U1,NXP_SOT902-3_XQFN-8_1.6x1.6mm_P0.5mm,2,NT3H2111W0FHKH,C710403,$0.5497,$1.0994
+PCB Fabrication,2-Layer Green (1.6mm HASL),5,PCB,-,$2.0200,$10.1000
+Economic PCBA,Setup/Stencil/Assembly/Extended,2,PCBA,-,$6.8950,$13.7900
+Total Excluding Shipping,-,-,-,-,-,$25.04
